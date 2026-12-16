@@ -1,4 +1,0 @@
-Static checks performed for this package:
-- main.py passes Python bytecode compilation (py_compile).
-- index.html, main.py, requirements, manifest, service worker, and app icons are included.
-- Live Firebase sign-in, Google provider, Firestore rules, Gemini, and Razorpay cannot be verified without access to the owner's cloud account and deployment environment.
