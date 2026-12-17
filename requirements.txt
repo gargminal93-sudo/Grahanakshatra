@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-pyswisseph
-astral
-tzdata
-pydantic
-google-genai
-razorpay
-firebase-admin
