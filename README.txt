@@ -1,21 +1,8 @@
-# Graha Nakshatra - working project package
+ग्रह नक्षत्र अपडेटेड बिल्ड
 
-## Included
-- index.html: existing Graha Nakshatra frontend, with the home screen refreshed.
-- main.py: existing FastAPI backend retained from the user's project.
-- requirements.txt: Python dependencies.
+मुख्य बदलाव:
+1. लाल/मैरून रंग हटाकर इंडिगो, टील और लैवेंडर रंग अपनाए गए।
+2. कुंडली परिणाम में PDF डाउनलोड बटन अब downloadKundliPDF() चलाता है; ब्राउज़र प्रिंट विंडो में Save as PDF चुनें।
+3. मौजूदा फ्रंटएंड और बैकएंड फाइलें सुरक्षित रखी गई हैं।
 
-## Run locally
-1. Install Python 3.10+.
-2. Open a terminal in this folder.
-3. Run: `pip install -r requirements.txt`
-4. Set the required environment variables for Gemini, Firebase Admin, and Razorpay using your own credentials.
-5. Run: `uvicorn main:app --host 127.0.0.1 --port 8000`
-6. Open: http://127.0.0.1:8000
-
-## Important
-- Existing Firebase web configuration in index.html is retained.
-- Do not share private service-account JSON, Razorpay secret keys, or Gemini API keys.
-- The frontend JavaScript syntax and Python syntax were checked.
-- Live Firebase login, Razorpay payments, astrology API responses, and every screen have NOT been end-to-end tested in this environment.
-- AstroSage reference was used only to inform feature/layout direction; this is not a copy of its private source code.
+नोट: वास्तविक Firebase/Razorpay और सर्वर परिनियोजन का परीक्षण अलग से करना होगा।
