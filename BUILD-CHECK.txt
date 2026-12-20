@@ -1,0 +1,6 @@
+BUILD CHECK
+- Frontend inline JavaScript syntax: checked with Node.js --check.
+- Backend Python syntax: checked with py_compile.
+- ZIP archive integrity: checked with unzip -t after packaging.
+- Live Firebase / Render / Gemini / Razorpay account behavior: not tested in this environment.
+- Python dependency imports: not all installed in this environment; install requirements.txt before running.
